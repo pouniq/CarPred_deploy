@@ -11,9 +11,8 @@ load_dotenv()
 
 PROJECT_ROOT = Path(__file__).resolve().parent
 MODEL_PATH = PROJECT_ROOT / "model_dir" / "SVR_Pipe.joblib"
-LOG_PATH = PROJECT_ROOT / os.getenv("LOG_DIR")
+LOG_PATH = PROJECT_ROOT / "logs" / "app.log"
 LOG_PATH.parent.mkdir(parents=True, exist_ok=True)
-
 
 
 logging.basicConfig(
