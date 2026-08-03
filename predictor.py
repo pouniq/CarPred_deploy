@@ -10,8 +10,13 @@ from joblib import load
 load_dotenv()
 
 PROJECT_ROOT = Path(__file__).resolve().parent
+<<<<<<< HEAD
 MODEL_PATH = PROJECT_ROOT / "model_dir" / "SVR_Pipe.joblib"
 LOG_PATH = PROJECT_ROOT / "logs" / "app.log"
+=======
+MODEL_PATH = PROJECT_ROOT / "model_dir" / "SVR_Model.joblib"
+LOG_PATH = PROJECT_ROOT / os.getenv("LOG_DIR")
+>>>>>>> c81ec51 (updated the model)
 LOG_PATH.parent.mkdir(parents=True, exist_ok=True)
 
 
