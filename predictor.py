@@ -11,7 +11,10 @@ load_dotenv()
 
 PROJECT_ROOT = Path(__file__).resolve().parent
 
-MODEL_PATH = PROJECT_ROOT / "model_dir" / "SVR_Model.joblib"
+
+
+MODEL_PATH = PROJECT_ROOT / "model_dir" / "Linear_Model.joblib"
+
 LOG_PATH = PROJECT_ROOT / "logs" / "app.log"
 
 LOG_PATH.parent.mkdir(parents=True, exist_ok=True)
